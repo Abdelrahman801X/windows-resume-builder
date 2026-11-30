@@ -58,7 +58,7 @@ In short: it is a normal Windows program. You open a file, pick a preset, press 
 | **Speed** | Depends on queue | ✅ Depends on your GPU |
 
 <p align="center">
-  <a href="https://share.google/byGV9skSE8s7TxjFw"><strong>⬇️ Download AI Resume Builder for Windows — Free</strong></a>
+  <a href="https://share.google/8R6sMNIBgESpQG2FZ"><strong>⬇️ Download AI Resume Builder for Windows — Free</strong></a>
 </p>
 
 ## ⚡ Quick Start
