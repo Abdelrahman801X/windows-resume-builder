@@ -215,4 +215,4 @@ covered in the Troubleshooting section.
 
 ---
 
-*windows-resume-builder · Updated 2026-12-19 · Shared under the MIT License*
+*windows-resume-builder · Updated 2026-12-20 · Shared under the MIT License*
